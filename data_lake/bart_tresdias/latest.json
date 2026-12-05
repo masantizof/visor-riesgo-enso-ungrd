@@ -1,12 +1,12 @@
 {
   "dataset": "bart_tresdias",
   "kind": "table",
-  "updated_at": "2026-11-28T18:47:58+00:00",
+  "updated_at": "2026-12-05T00:48:00+00:00",
   "files": {
-    "xlsx": "data_lake/bart_tresdias/dt=2026-11-28/tresdias.xlsx",
-    "parquet": "data_lake/bart_tresdias/dt=2026-11-28/bart_tresdias.parquet"
+    "xlsx": "data_lake/bart_tresdias/dt=2026-12-05/tresdias.xlsx",
+    "parquet": "data_lake/bart_tresdias/dt=2026-12-05/bart_tresdias.parquet"
   },
   "source_url": "https://bart.ideam.gov.co/ospa/Alertas/datos_diarios_preliminares/tresdias.xlsx",
   "descripcion": "BART diario",
-  "signature": "Sat, 28 Nov 2026 15:22:11 GMT|53554"
+  "signature": "Fri, 04 Dec 2026 15:13:05 GMT|52670"
 }

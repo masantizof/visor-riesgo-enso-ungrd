@@ -1,11 +1,11 @@
 {
   "dataset": "bart_temp_max",
   "kind": "table",
-  "updated_at": "2026-11-28T18:48:02+00:00",
+  "updated_at": "2026-12-05T00:48:08+00:00",
   "files": {
-    "xlsx": "data_lake/bart_temp_max/dt=2026-11-28/temperaturamax.xlsx"
+    "xlsx": "data_lake/bart_temp_max/dt=2026-12-05/temperaturamax.xlsx"
   },
   "source_url": "https://bart.ideam.gov.co/ospa/Alertas/datos_diarios_preliminares/temperaturamax.xlsx",
   "descripcion": "BART diario",
-  "signature": "Sat, 28 Nov 2026 15:36:59 GMT|421834"
+  "signature": "Fri, 04 Dec 2026 15:11:21 GMT|406293"
 }
