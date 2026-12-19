@@ -1,11 +1,11 @@
 {
   "dataset": "bart_precipitacion",
   "kind": "table",
-  "updated_at": "2026-12-05T00:48:05+00:00",
+  "updated_at": "2026-12-19T00:22:26+00:00",
   "files": {
-    "xlsx": "data_lake/bart_precipitacion/dt=2026-12-05/precipitacion.xlsx"
+    "xlsx": "data_lake/bart_precipitacion/dt=2026-12-19/precipitacion.xlsx"
   },
   "source_url": "https://bart.ideam.gov.co/ospa/Alertas/datos_diarios_preliminares/precipitacion.xlsx",
   "descripcion": "BART diario",
-  "signature": "Fri, 04 Dec 2026 15:17:53 GMT|1727513"
+  "signature": "Fri, 18 Dec 2026 15:39:52 GMT|1766267"
 }
