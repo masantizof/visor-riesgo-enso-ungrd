@@ -1,11 +1,11 @@
 {
   "dataset": "bart_temp_med",
   "kind": "table",
-  "updated_at": "2026-12-21T00:21:17+00:00",
+  "updated_at": "2026-12-22T00:14:08+00:00",
   "files": {
-    "xlsx": "data_lake/bart_temp_med/dt=2026-12-21/temperaturamed.xlsx"
+    "xlsx": "data_lake/bart_temp_med/dt=2026-12-22/temperaturamed.xlsx"
   },
   "source_url": "https://bart.ideam.gov.co/ospa/Alertas/datos_diarios_preliminares/temperaturamed.xlsx",
   "descripcion": "BART diario",
-  "signature": "Sat, 19 Dec 2026 15:15:01 GMT|226198"
+  "signature": "Mon, 21 Dec 2026 15:27:06 GMT|227223"
 }

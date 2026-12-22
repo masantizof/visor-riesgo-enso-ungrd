@@ -1,11 +1,11 @@
 {
   "dataset": "acumulado_lluvia_mes",
   "kind": "table",
-  "updated_at": "2026-12-21T00:21:21+00:00",
+  "updated_at": "2026-12-22T00:14:13+00:00",
   "files": {
-    "xlsx": "data_lake/acumulado_lluvia_mes/dt=2026-12-21/lluvia-diciembre-26.xlsx"
+    "xlsx": "data_lake/acumulado_lluvia_mes/dt=2026-12-22/lluvia-diciembre-26.xlsx"
   },
   "source_url": "https://bart.ideam.gov.co/ospa/Alertas/datos_diarios_preliminares/lluvia-diciembre-26.xlsx",
   "descripcion": "Acumulado mensual (lluvia-diciembre-26.xlsx)",
-  "signature": "Sat, 19 Dec 2026 13:50:50 GMT|2021487"
+  "signature": "Mon, 21 Dec 2026 13:42:05 GMT|2021529"
 }

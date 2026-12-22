@@ -1,11 +1,11 @@
 {
   "dataset": "enso_riesgo",
   "kind": "enso_risk_cross",
-  "updated_at": "2026-12-21T00:42:07+00:00",
+  "updated_at": "2026-12-22T00:57:13+00:00",
   "files": {
-    "geojson": "data_lake/enso_riesgo/dt=2026-12-21/enso_riesgo_municipal.geojson",
-    "parquet": "data_lake/enso_riesgo/dt=2026-12-21/enso_riesgo_municipal.parquet",
-    "rollup": "data_lake/enso_riesgo/dt=2026-12-21/rollup_departamental.json"
+    "geojson": "data_lake/enso_riesgo/dt=2026-12-22/enso_riesgo_municipal.geojson",
+    "parquet": "data_lake/enso_riesgo/dt=2026-12-22/enso_riesgo_municipal.parquet",
+    "rollup": "data_lake/enso_riesgo/dt=2026-12-22/rollup_departamental.json"
   },
   "fase_enso": "El Niño",
   "n_municipios": 1122,
