@@ -1,12 +1,12 @@
 {
   "dataset": "bart_dia",
   "kind": "table",
-  "updated_at": "2026-12-22T00:14:01+00:00",
+  "updated_at": "2026-12-27T00:30:14+00:00",
   "files": {
-    "xlsx": "data_lake/bart_dia/dt=2026-12-22/dia.xlsx",
-    "parquet": "data_lake/bart_dia/dt=2026-12-22/bart_dia.parquet"
+    "xlsx": "data_lake/bart_dia/dt=2026-12-27/dia.xlsx",
+    "parquet": "data_lake/bart_dia/dt=2026-12-27/bart_dia.parquet"
   },
   "source_url": "https://bart.ideam.gov.co/ospa/Alertas/datos_diarios_preliminares/dia.xlsx",
   "descripcion": "BART diario",
-  "signature": "Mon, 21 Dec 2026 15:29:48 GMT|60126"
+  "signature": "Sat, 26 Dec 2026 15:31:56 GMT|47673"
 }
