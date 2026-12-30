@@ -1,7 +1,7 @@
 {
   "dataset": "enso_riesgo",
   "kind": "enso_risk_cross",
-  "updated_at": "2026-12-30T00:46:03+00:00",
+  "updated_at": "2026-12-30T18:23:14+00:00",
   "files": {
     "geojson": "data_lake/enso_riesgo/dt=2026-12-30/enso_riesgo_municipal.geojson",
     "parquet": "data_lake/enso_riesgo/dt=2026-12-30/enso_riesgo_municipal.parquet",
