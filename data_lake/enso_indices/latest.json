@@ -1,11 +1,11 @@
 {
   "dataset": "enso_indices",
   "kind": "enso",
-  "updated_at": "2026-12-30T18:23:13+00:00",
+  "updated_at": "2026-12-31T00:25:34+00:00",
   "files": {
-    "oni_raw": "data_lake/enso_indices/dt=2026-12-30/oni.ascii.txt",
-    "oni_table": "data_lake/enso_indices/dt=2026-12-30/oni.parquet",
-    "assessment": "data_lake/enso_indices/dt=2026-12-30/assessment.json"
+    "oni_raw": "data_lake/enso_indices/dt=2026-12-31/oni.ascii.txt",
+    "oni_table": "data_lake/enso_indices/dt=2026-12-31/oni.parquet",
+    "assessment": "data_lake/enso_indices/dt=2026-12-31/assessment.json"
   },
   "fase": "El Niño",
   "intensidad": "muy fuerte",
