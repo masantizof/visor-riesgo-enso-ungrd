@@ -1,11 +1,11 @@
 {
   "dataset": "acumulado_tempmax_mes",
   "kind": "table",
-  "updated_at": "2026-12-30T18:23:12+00:00",
+  "updated_at": "2026-12-31T18:33:34+00:00",
   "files": {
-    "xlsx": "data_lake/acumulado_tempmax_mes/dt=2026-12-30/Temp-max-diciembre-26.xlsx"
+    "xlsx": "data_lake/acumulado_tempmax_mes/dt=2026-12-31/Temp-max-diciembre-26.xlsx"
   },
   "source_url": "https://bart.ideam.gov.co/ospa/Alertas/datos_diarios_preliminares/Temp-max-diciembre-26.xlsx",
   "descripcion": "Acumulado mensual (Temp-max-diciembre-26.xlsx)",
-  "signature": "Wed, 30 Dec 2026 13:38:16 GMT|92564"
+  "signature": "Thu, 31 Dec 2026 13:37:20 GMT|92545"
 }
